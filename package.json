@@ -1,0 +1,17 @@
+{
+  "name": "ftz-trace-chain",
+  "version": "2.0.0",
+  "private": true,
+  "description": "自贸港跨境商品溯源与存证联盟链（PoW + TCP P2P + Node.js 全栈）",
+  "scripts": {
+    "setup": "npm install --prefix contracts && npm install --prefix backend && npm install --prefix frontend",
+    "dev": "node scripts/dev.js",
+    "seed": "node scripts/seed.js",
+    "reset": "node scripts/reset.js",
+    "chain:gongyingshang": "npm --prefix contracts run node:gongyingshang",
+    "chain:wuliu": "npm --prefix contracts run node:wuliu",
+    "chain:haiguan": "npm --prefix contracts run node:haiguan",
+    "chain:shuru": "npm --prefix contracts run shuru",
+    "test:backend": "node backend/ceshiBackend.js"
+  }
+}

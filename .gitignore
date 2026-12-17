@@ -1,0 +1,18 @@
+# 依赖
+node_modules/
+
+# 构建产物
+frontend/dist/
+
+# 后端私钥（首次启动自动生成）
+data/backend-keys.json
+
+# 本地日志与截图
+*.log
+npm-debug.log*
+.screenshots/
+
+# 编辑器与系统文件
+.DS_Store
+.idea/
+.vscode/
